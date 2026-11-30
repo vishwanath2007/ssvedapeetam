@@ -95,7 +95,7 @@ nav .fa{
         font-size: 20px;
     }
     .nav-links ul li{
-        display: block;
+        display: #fff;
     }
     .nav-links{
         position: fixed;
