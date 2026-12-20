@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image gallary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="gallary-header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png" alt="" srcset=""></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times-circle" onclick="hideMenu()"></i>
+                <ul>
+                   <li><a href="index.html" style="color: black;">HOME</a></li>
+                    <li><a href="about.html" style="color: black;">ABOUT</a></li>
+                    <li><a href="timeing.html" style="color: black;">TIMEING</a></li>
+                    <li><a href="images.html" style="color: black;">IMAGES</a></li>
+                    <li><a href="contact us.html" style="color: black;">CONTACT</a></li>
+                    <li> <a href="facilities.html" style="color: black;">PROGRAMS</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>DASARA GALLARY</h1>
+    <div class="full-image" id="fullimage">1
+        <img src="img/IMG-20261216-WA0013.jpg"  id="fullimg">
+        <span onclick="closefullimg()">X</span>
+    </div>
+    <div class="dasara-gallary">
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0013.jpg" alt="" onclick="openfullimg(this.src)">
+        
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0014.jpg" alt="" onclick="openfullimg(this.src)">
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0015.jpg" alt="" onclick="openfullimg(this.src)">
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0016.jpg" alt="" onclick="openfullimg(this.src)">
+        
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0017.jpg" alt="" onclick="openfullimg(this.src)">
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0025.jpg" alt="" onclick="openfullimg(this.src)">
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0020.jpg" alt="" onclick="openfullimg(this.src)">
+            
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0020.jpg" alt="" onclick="openfullimg(this.src)">
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0023.jpg" alt="" onclick="openfullimg(this.src)">
+        </div>
+        <div class="layer">
+        <img src="img/IMG-20261216-WA0024.jpg" alt="" onclick="openfullimg(this.src)">y
+        </div> 
+    </div>
+    </section>
+
+    <script>
+        var fullimage=document.getElementById("fullimage");
+        var fullimg=document.getElementById("fullimg");
+
+        function openfullimg(imgSrc){
+            fullimage.style.display="flex";
+            fullimg.src=imgSrc;
+        }
+        function closefullimg(){
+            fullimage.style.display="none";
+        }
+
+    </script>
+</body>
+</html>
